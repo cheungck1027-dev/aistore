@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60" role="img" aria-label="AIHub">
+  <defs>
+    <linearGradient id="aihub-logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="aihub-logo-inner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a5b4fc"/>
+      <stop offset="100%" stop-color="#c4b5fd"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(8 6)">
+    <polygon points="24,0 46,12 46,36 24,48 2,36 2,12" fill="url(#aihub-logo-grad)"/>
+    <polygon points="24,10 38,17 38,31 24,38 10,31 10,17" fill="none" stroke="url(#aihub-logo-inner)" stroke-width="1.5" opacity="0.9"/>
+    <circle cx="24" cy="24" r="4" fill="#ffffff"/>
+    <line x1="24" y1="24" x2="38" y2="17" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+    <line x1="24" y1="24" x2="38" y2="31" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+    <line x1="24" y1="24" x2="10" y2="17" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+    <line x1="24" y1="24" x2="10" y2="31" stroke="#ffffff" stroke-width="1.2" opacity="0.7"/>
+  </g>
+  <text x="68" y="38" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="26" font-weight="700" fill="#1f2937" letter-spacing="-0.5">
+    AI<tspan fill="url(#aihub-logo-grad)">Hub</tspan>
+  </text>
+</svg>
